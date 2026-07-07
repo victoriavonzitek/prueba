@@ -12,8 +12,8 @@ text-decoration: none;
 
 
 :root{
-    --color-primario: rgba(33, 56, 41, 0.788);
-    --color-secundario: rgb(99, 177, 131);
+    --color-primario: rgba(0, 10, 68, 0.788);
+    --color-secundario: rgb(127, 190, 219);
     --altura-header: 320px;
     --fuente-titulos:'Lucida Sans';
     --texto-color-primario:white;
@@ -81,13 +81,24 @@ header{
 .cuadrado-boton{
     height:50px; 
     width: 50px;
-    background-color: rgb(39, 80, 39);
+    background-color: rgb(32, 56, 83);
 }
 
 .degradado{
     background: linear-gradient(135deg, var(--color-primario), var (var(--color-secundario)));
     height: 100%;
-    width: 100%;
+    width: 100%; 
+}
+
+.ofertas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: -100px;
+    gap: 1em;
+    padding: 1em 0;
+    background-color: rgb(20, 47, 78);
+    color:blue;
 }
 
 .categorias{
@@ -120,14 +131,16 @@ header{
 
 .item-categoria:hover{
     background-color: var(--color-primario);
-    color: rgb(23, 71, 23);
+    color: rgb(1, 18, 54);
     transform:scale(1.1);
     cursor: pointer;
     border-radius: 3em;
     box-shadow: 0 6px 26px -3px rgba(0,0,0,0.75);
 }
 
-.item-categoria .fa{ font-size: 1.5em; }   
+.item-categoria .fa{ font-size: 1.5em; }  
+
+
 
 
 main{
